@@ -1,0 +1,6 @@
+var myLogModule = require('./Log.js');
+myLogModule.info("Node js Application Started");
+// myLogModule.error("This is an error message");
+// myLogModule.warning("This is a warning message");
+console.log(__filename);
+console.log(__dirname);
